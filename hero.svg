@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" role="img" aria-labelledby="t d">
+<title id="t">Oguzhan, Product Engineer</title>
+<desc id="d">A phone screen changes as a product moves through five stages: idea, build, ship, measure, grow.</desc>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.s{opacity:0;animation:screen 10s linear infinite both}
+.n{opacity:0;animation:screen 10s linear infinite both}
+.d1{animation-delay:0s}.d2{animation-delay:2s}.d3{animation-delay:4s}.d4{animation-delay:6s}.d5{animation-delay:8s}
+@keyframes screen{0%{opacity:0}2%,18%{opacity:1}20%,100%{opacity:0}}
+.dot{animation:move 10s ease-in-out infinite}
+@keyframes move{0%,16%{transform:translateX(0)}20%,36%{transform:translateX(140px)}40%,56%{transform:translateX(280px)}60%,76%{transform:translateX(420px)}80%,97%{transform:translateX(560px)}100%{transform:translateX(0)}}
+.float{animation:float 5s ease-in-out infinite alternate}
+@keyframes float{from{transform:translateY(-5px)}to{transform:translateY(5px)}}
+.bar{transform-box:fill-box;transform-origin:bottom;animation:bar 2s ease-out infinite}
+@keyframes bar{0%{transform:scaleY(.1)}45%,100%{transform:scaleY(1)}}
+.line{stroke-dasharray:260;animation:line 2s ease-out infinite}
+@keyframes line{0%{stroke-dashoffset:260}60%,100%{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.d5{opacity:1}.dot{transform:translateX(560px)}}
+</style>
+<defs><clipPath id="c"><rect width="1200" height="440" rx="24"/></clipPath></defs>
+<g clip-path="url(#c)">
+<rect width="1200" height="440" fill="#0E1A2B"/>
+<circle cx="985" cy="220" r="250" fill="#14263D"/>
+<circle cx="985" cy="220" r="185" fill="#1B324E"/>
+
+<text x="72" y="142" font-size="84" font-weight="800" letter-spacing="-2.5" fill="#F6EFE3">Oguzhan</text>
+<text x="76" y="194" font-size="34" font-weight="600" fill="#FF8A3D">Product Engineer</text>
+<text x="76" y="238" font-size="23" fill="#B4C2D3">Mobile SaaS and AI products, from idea to growth.</text>
+
+<path d="M90 330H650" stroke="#35506F" stroke-width="3"/>
+<g fill="#0E1A2B" stroke="#35506F" stroke-width="3">
+<circle cx="90" cy="330" r="9"/><circle cx="230" cy="330" r="9"/><circle cx="370" cy="330" r="9"/><circle cx="510" cy="330" r="9"/><circle cx="650" cy="330" r="9"/></g>
+<g font-size="21" font-weight="600" text-anchor="middle" fill="#8FA3BA">
+<text x="90" y="374">Idea</text><text x="230" y="374">Build</text><text x="370" y="374">Ship</text><text x="510" y="374">Measure</text><text x="650" y="374">Grow</text></g>
+<g font-size="21" font-weight="600" text-anchor="middle" fill="#F6EFE3">
+<text class="n d1" x="90" y="374">Idea</text><text class="n d2" x="230" y="374">Build</text><text class="n d3" x="370" y="374">Ship</text><text class="n d4" x="510" y="374">Measure</text><text class="n d5" x="650" y="374">Grow</text></g>
+<g class="dot"><circle cx="90" cy="330" r="19" fill="#FF8A3D" opacity=".25"/><circle cx="90" cy="330" r="10" fill="#FF8A3D"/></g>
+
+<g class="float">
+<rect x="885" y="35" width="200" height="370" rx="34" fill="#070E18"/>
+<rect x="895" y="45" width="180" height="350" rx="25" fill="#F6EFE3"/>
+<rect x="955" y="55" width="60" height="16" rx="8" fill="#070E18"/>
+
+<g class="s d1" fill="none" stroke="#7C8896" stroke-width="2.5" stroke-dasharray="7 6">
+<rect x="913" y="95" width="144" height="90" rx="12"/><path d="M913 185L1057 95M913 95L1057 185"/>
+<path d="M913 215H1040M913 238H1000"/><rect x="913" y="265" width="66" height="50" rx="10"/><rect x="991" y="265" width="66" height="50" rx="10"/><rect x="913" y="336" width="144" height="38" rx="19"/></g>
+
+<g class="s d2">
+<rect x="913" y="95" width="144" height="90" rx="12" fill="#2A9D8F"/><circle cx="1030" cy="120" r="12" fill="#F6EFE3"/><path d="M913 173L955 130L987 162L1008 143L1057 178V173Q1057 185 1045 185H925Q913 185 913 173Z" fill="#14263D"/>
+<rect x="913" y="208" width="127" height="13" rx="6" fill="#14263D"/><rect x="913" y="232" width="87" height="11" rx="5" fill="#B9B4AA"/>
+<rect x="913" y="265" width="66" height="50" rx="10" fill="#FFD0AE"/><rect x="991" y="265" width="66" height="50" rx="10" fill="#BFE3DC"/>
+<rect x="913" y="336" width="144" height="38" rx="19" fill="#FF8A3D"/></g>
+
+<g class="s d3"><circle cx="985" cy="195" r="52" fill="#2A9D8F"/><path d="M961 196L978 213L1010 179" fill="none" stroke="#F6EFE3" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="985" y="290" font-size="25" font-weight="700" text-anchor="middle" fill="#14263D">Shipped</text><text x="985" y="318" font-size="16" text-anchor="middle" fill="#5F6B78">Now the real work</text></g>
+
+<g class="s d4"><text x="913" y="115" font-size="20" font-weight="700" fill="#14263D">What users do</text>
+<g fill="#2A9D8F"><rect class="bar" x="915" y="230" width="22" height="110" rx="5"/><rect class="bar" x="945" y="180" width="22" height="160" rx="5"/><rect class="bar" x="975" y="250" width="22" height="90" rx="5"/><rect class="bar" x="1005" y="205" width="22" height="135" rx="5"/></g><rect class="bar" x="1035" y="150" width="22" height="190" rx="5" fill="#FF8A3D"/>
+<path d="M913 346H1057" stroke="#14263D" stroke-width="2"/></g>
+
+<g class="s d5"><rect x="895" y="45" width="180" height="350" rx="25" fill="#FF8A3D"/><rect x="955" y="55" width="60" height="16" rx="8" fill="#070E18"/>
+<text x="913" y="118" font-size="24" font-weight="700" fill="#14263D">Then repeat</text>
+<path class="line" d="M915 335C965 330 985 290 1005 245S1035 175 1053 160" fill="none" stroke="#14263D" stroke-width="8" stroke-linecap="round"/><circle cx="1053" cy="160" r="9" fill="#F6EFE3"/></g>
+</g>
+</g>
+</svg>
