@@ -1,31 +1,43 @@
-<h1 align="center">Hi 👋, I'm Oguzhan </h1>
-<h2 align="center">Mobile Developer from Turkey 🇹🇷</h2>
-<h1 align="center"><img width="512" src="https://media.giphy.com/media/7XuzvVcyCheHPsaIlI/giphy.gif"></h1>
-
-
-- 🔭 I’m currently working on Mobile Development
-- 💬 Ask me about anything [here](oguzhany1337@gmail.com)
-
-
-  
-<h3 align="center">Languages and Tools:</h3>
-
-<p align="center"> 
-    <img src="https://user-images.githubusercontent.com/51419598/152648731-567997ec-ac1c-4a9c-a816-a1fb1882abbe.png" alt="flutter" width="40" height="40"/> 
-  <img src="https://cdn-icons-png.flaticon.com/512/5968/5968350.png" width="40" height="40"/> 
-    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968371.png" alt="swift" width="40" height="40"/> 
-  </a>  
-    <img src="https://git-scm.com/images/logos/downloads/Git-Icon-1788C.png" alt="git" width="40" height="40"/> 
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Visual_Studio_Code_1.35_icon.svg/2048px-Visual_Studio_Code_1.35_icon.svg.png" width="40" height="40"/> 
-    
-  </a>
+<p align="center">
+  <img src="./hero.svg" width="100%" alt="Oguzhan, Product Engineer. Mobile SaaS and AI products, from idea to growth." />
 </p>
-
-
-<p align= "center">
-  <img height= "150" src="https://github-readme-stats.vercel.app/api?username=OguzhanYildirimm&theme=react&show_icons=true&include_all_commits=true" />
-  <img height= "150" src="https://github-readme-streak-stats.herokuapp.com/?user=oguzhanyildirimm&" alt="oguzhanyildirimm" />
-  <img height= "150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OguzhanYildirimm&theme=react&layout=compact" />
+ 
+Hi, I'm Oguzhan 👋 A computer engineer from Turkey 🇹🇷 who builds mobile products end to end. I care about the code, and just as much about whether anyone uses what it makes.
+ 
+### What I do
+ 
+| | |
+|:--|:--|
+| 📱 **Mobile** | Apps with Flutter and Swift, from first screen to store release |
+| 🤖 **AI** | AI features that solve a user problem, not AI for the sake of it |
+| 📈 **Product** | UX, analytics, monetization and growth, owned alongside the code |
+ 
+<!--
+### Building now
+ 
+Fill this in and remove the comment markers. One line per product, with a real result if you have one.
+ 
+- **[Product name](https://link)**: what it does and for whom. `Flutter` `AI`
+- **[Product name](https://link)**: what it does and for whom. `Swift`
+-->
+ 
+### Tools
+ 
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter,swift,py,git,vscode" alt="Flutter, Swift, Python, Git, VS Code" />
 </p>
-
-------
+ 
+### On GitHub
+ 
+<p align="center">
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=OguzhanYildirimm&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0E1A2B&title_color=FF8A3D&icon_color=FF8A3D&text_color=F6EFE3" alt="GitHub stats" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OguzhanYildirimm&layout=compact&hide_border=true&bg_color=0E1A2B&title_color=FF8A3D&text_color=F6EFE3" alt="Most used languages" />
+</p>
+<p align="center">
+  <img height="150" src="https://streak-stats.demolab.com/?user=OguzhanYildirimm&hide_border=true&background=0E1A2B&ring=FF8A3D&fire=FF8A3D&currStreakLabel=FF8A3D&currStreakNum=F6EFE3&sideNums=F6EFE3&sideLabels=F6EFE3&dates=B4C2D3" alt="GitHub contribution streak" />
+</p>
+ 
+### Say hi
+ 
+Got a product idea, or a question about mobile or AI? **[oguzhany1337@gmail.com](mailto:oguzhany1337@gmail.com)**
+ 
