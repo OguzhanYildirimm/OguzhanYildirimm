@@ -1,35 +1,31 @@
-<p align="center">
-  <img src="./hero.svg" width="100%" alt="Oguzhan, Product Engineer. Mobile SaaS and AI products, from idea to growth." />
-</p>
+<img src="./assets/banner.svg" width="100%" alt="Oğuzhan, product engineer at Voiser AI">
 
-Hi, I'm Oguzhan 👋 A computer engineer from Turkey 🇹🇷 who builds mobile products end to end. I care about the code, and just as much about whether anyone uses what it makes.
+I take features from the first definition to release, then keep going once the numbers come in. These days that mostly means AI products for the web, mobile and desktop.
 
-### What I do
+Before Voiser I spent two years at OdaMobil, where I designed and shipped more than five Flutter apps. Together they passed 190K downloads.
 
-| | |
-|:--|:--|
-| 📱 **Mobile** | Apps with Flutter and Swift, from first screen to store release |
-| 🤖 **AI** | AI features that solve a user problem, not AI for the sake of it |
-| 📈 **Product** | UX, analytics, monetization and growth, owned alongside the code |
+## Selected work
 
-### Building
+<p><a href="https://aura.voiser.ai"><img src="./assets/aura.svg" width="50%" alt="AURA: an answer linked to the highlighted line it came from"></a><a href="https://voiser.live"><img src="./assets/voiser-live.svg" width="50%" alt="Voiser Live: one greeting arriving on three phones in three languages"></a><a href="https://lawly.tr"><img src="./assets/lawly-local.svg" width="50%" alt="Lawly Local: one case file lifted from a full shelf"></a><img src="./assets/mobile-apps.svg" width="50%" alt="Mobile apps: scales, a maths symbol, a leaf and a portrait"></p>
 
-- **[Voiser](https://voiser.ai)**: my day job. A voice AI platform for text to speech, transcription, dubbing and voice cloning.
-- **[Ferah](https://github.com/OguzhanYildirimm/Ferah)**: a macOS menu bar app that monitors your system and cleans up disk space without touching your projects. `Swift` `SwiftUI` `Open source`
-- **[Growth Flutter SDK](https://github.com/OguzhanYildirimm/growth-flutter-sdk)**: connects Firebase, Adjust and RevenueCat in one Flutter package, so purchases and events land on the right user. `Dart` `Open source`
+**[AURA](https://aura.voiser.ai)** is an assistant for companies. It answers from their own documents, links every answer to its source, and can hand the result back as a Word or Excel file. It runs on a local server, on a Mac or hosted.
 
-### Tools
+**[Voiser Live](https://voiser.live)** interprets live events. Guests scan a QR code and follow the talk in their own language, as audio or captions. It translates into 77 languages.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=flutter,swift,py,git,vscode" alt="Flutter, Swift, Python, Git, VS Code" />
-</p>
+**[Lawly Local](https://lawly.tr)** searches 12 million Turkish court decisions and cites the ones it used. It works offline, with open-source models. I built the retrieval as part of a Voiser collaboration.
 
-### On GitHub
+**Mobile apps**: Lawly AI for legal work, [SnapSolver](https://play.google.com/store/apps/details?id=com.odamobil.blackboard.ai) for homework, Plantoo for plants and AI Headshot Studio for portraits.
 
-<p align="center">
-  <img height="150" src="https://streak-stats.demolab.com/?user=OguzhanYildirimm&hide_border=true&background=0E1A2B&ring=FF8A3D&fire=FF8A3D&currStreakLabel=FF8A3D&currStreakNum=F6EFE3&sideNums=F6EFE3&sideLabels=F6EFE3&dates=B4C2D3" alt="GitHub contribution streak" />
-</p>
+## Open source
 
-### Say hi
+**[Ferah](https://github.com/OguzhanYildirimm/Ferah)** is a macOS menu bar app that watches your system and clears disk space without touching your projects.
 
-Got a product idea, or a question about mobile or AI? **[oguzhany1337@gmail.com](mailto:oguzhany1337@gmail.com)**
+**[Growth Flutter SDK](https://github.com/OguzhanYildirimm/growth-flutter-sdk)** wires Firebase, Adjust and RevenueCat together, so every purchase lands on the right user.
+
+## What I work with
+
+TypeScript, React and Next.js on the web. Flutter on mobile. Python, FastAPI and PostgreSQL behind both. For AI, mostly retrieval: pgvector, reranking, local models and MCP. It all ships on Google Cloud or Azure.
+
+## Say hello
+
+[oguzhany1337@gmail.com](mailto:oguzhany1337@gmail.com)
